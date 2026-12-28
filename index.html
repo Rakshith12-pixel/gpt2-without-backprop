@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Rakshith Rao fine-tunes GPT-2 with expectation–maximization and compares exact match and steady-state VRAM against backpropagation.">
 <meta name="author" content="Rakshith Rao">
-<title>Can you fine-tune GPT-2 without backpropagation? | Rakshith Rao</title>
+<title>I used an algorithm from 1977 to fine-tune GPT-2 with no end-to-end gradients | Rakshith Rao</title>
 <style>
   :root{color-scheme:light;--ink:#202823;--muted:#4c5c51;--green:#266548;--rule:#dce8df;--soft:#f3f9f4;--blue:#326d97;--purple:#8054a6;--full:#43834f}
   *{box-sizing:border-box}
@@ -82,7 +82,7 @@
   <main>
     <article>
       <header class="intro">
-        <h1>Can you fine-tune GPT-2 without backpropagation?</h1>
+        <h1>I used an algorithm from 1977 to fine-tune GPT-2 with no end-to-end gradients</h1>
         <p class="byline"><strong>Rakshith Rao</strong> · <time datetime="2026-12-25">December 25, 2026</time></p>
         <p class="dek">I fine-tuned a 124-million-parameter GPT-2 with expectation–maximization <strong>without a single <code>.backward()</code> call</strong>. It came within <strong>25.1% of backpropagation + AdamW’s peak exact match</strong> on SCAN (70.6% vs. 94.2%) while using <strong>about 60% less steady-state VRAM</strong>. That’s a striking reminder that deep networks can learn through local updates.</p>
       </header>
